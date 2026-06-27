@@ -12,18 +12,11 @@ running in **Apple Terminal** — that actually focus the right tab when you cli
 
 ## What it looks like
 
-```
-┌──────────────────────────────────┐   ┌──────────────────────────────────┐
-│  Terminal                        │   │  Terminal                        │
-│  🔐 Allow?                       │   │  ✅ Done                         │
-│  StickySync                      │   │  StickySync                      │
-│  Bash — run the test suite       │   │  Pushed the fix and tagged v0.7… │
-└──────────────────────────────────┘   └──────────────────────────────────┘
-        ↑ permission, with the                  ↑ finished — topic of what
-          specific pending action                 it did (only when you're away)
-```
+<img src="docs/banner.png" width="380" alt="Claude Code notifications: Done and Waiting-for-you banners with per-project subtitles and a topic line">
 
-> Replace this with a real screenshot/GIF — `Cmd-Shift-5` while a notification is on screen.
+Each banner carries the Terminal icon, a state (🔐 / 💬 / ✅), the project as a subtitle,
+and the specific action or topic. Different sessions stay distinct — click one to land on
+exactly that tab.
 
 ## Why not just use terminal-notifier?
 
