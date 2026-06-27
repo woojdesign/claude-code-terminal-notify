@@ -10,6 +10,21 @@ running in **Apple Terminal** — that actually focus the right tab when you cli
   Suppressed when you're already looking at that tab, so it's not per-turn spam.
 - **Click any notification → it jumps to the exact Terminal tab** running that session.
 
+## What it looks like
+
+```
+┌──────────────────────────────────┐   ┌──────────────────────────────────┐
+│  Terminal                        │   │  Terminal                        │
+│  🔐 Allow?                       │   │  ✅ Done                         │
+│  StickySync                      │   │  StickySync                      │
+│  Bash — run the test suite       │   │  Pushed the fix and tagged v0.7… │
+└──────────────────────────────────┘   └──────────────────────────────────┘
+        ↑ permission, with the                  ↑ finished — topic of what
+          specific pending action                 it did (only when you're away)
+```
+
+> Replace this with a real screenshot/GIF — `Cmd-Shift-5` while a notification is on screen.
+
 ## Why not just use terminal-notifier?
 
 `terminal-notifier` 2.0.0 posts a banner and then **exits immediately**. Its click
